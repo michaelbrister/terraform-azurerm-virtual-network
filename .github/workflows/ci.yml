@@ -36,5 +36,5 @@ jobs:
       contents: write
     uses: michaelbrister/terraform-module-workflows/.github/workflows/tag-module.yml@e556b8a1d310826107b1c2e10ba926dc7b588358
     with:
-      dry_run: true
+      dry_run: ${{ github.event_name != 'workflow_dispatch' || inputs.bump != 'initial' }}
       bump: ${{ inputs.bump || 'auto' }}
