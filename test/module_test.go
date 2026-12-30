@@ -42,7 +42,7 @@ func TestVirtualNetworkMockedPlanAndExamples(t *testing.T) {
 		t.Fatal(err)
 	}
 	copyFiles(t, dir, append(files, "../tests/plan.tftest.hcl")...)
-	siblings, err := filepath.Glob("../../tf-module-azurerm-*")
+	siblings, err := filepath.Glob("../../terraform-azurerm-*")
 	if err != nil {
 		t.Fatal(err)
 	}

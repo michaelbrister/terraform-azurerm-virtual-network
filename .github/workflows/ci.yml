@@ -29,7 +29,7 @@ jobs:
   policy:
     permissions:
       contents: read
-    uses: michaelbrister/terraform-module-workflows/.github/workflows/conftest.yml@ea6193a06024d531f2ff6c9dec9690b9daf6921d
+    uses: michaelbrister/terraform-module-workflows/.github/workflows/conftest.yml@521170c969b5496a3a8ce2f3f7c2bdf5d29e900c
     with:
       policy_set: module
       enforcement: warn
@@ -43,7 +43,7 @@ jobs:
     permissions:
       actions: read
       contents: write
-    uses: michaelbrister/terraform-module-workflows/.github/workflows/tag-module.yml@e556b8a1d310826107b1c2e10ba926dc7b588358
+    uses: michaelbrister/terraform-module-workflows/.github/workflows/tag-module.yml@521170c969b5496a3a8ce2f3f7c2bdf5d29e900c
     with:
       dry_run: ${{ github.event_name != 'workflow_dispatch' || inputs.bump != 'initial' }}
       bump: ${{ inputs.bump || 'auto' }}

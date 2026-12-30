@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-virtual-network/test
+module github.com/michaelbrister/terraform-azurerm-virtual-network/test
 
 go 1.26.0
 

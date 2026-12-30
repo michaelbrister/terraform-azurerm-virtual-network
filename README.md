@@ -6,7 +6,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "virtual_network" {
-  source              = "../tf-module-azurerm-virtual-network"
+  source              = "../terraform-azurerm-virtual-network"
   workload            = "orders"
   environment         = "dev"
   resource_group_name = "rg-orders-dev-eus-01"
